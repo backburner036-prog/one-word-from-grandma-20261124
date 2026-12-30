@@ -1,5 +1,7 @@
 # One Word From Grandma
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 ![make.fun](https://make.fun/badge/u-0xkianno-one-word-from-grandma-f04bed16.svg)
 ![rank](https://make.fun/badge/u-0xkianno-one-word-from-grandma-f04bed16/backburner036-prog/one-word-from-grandma-20261124/rank.svg)
 ![reward](https://make.fun/badge/u-0xkianno-one-word-from-grandma-f04bed16/backburner036-prog/one-word-from-grandma-20261124/reward.svg)
